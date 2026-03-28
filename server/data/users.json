@@ -1,0 +1,1456 @@
+{
+  "users": [
+    {
+      "id": "usr_001",
+      "name": "Sarah Mitchell",
+      "age": 34,
+      "avatar": "SM",
+      "color": "#6C63FF",
+      "traumaType": "accident",
+      "triggerType": "traffic",
+      "sensitivityLevel": 65,
+      "therapyStartDate": "2026-01-10",
+      "therapistNotes": "Sarah shows steady improvement with vehicle-related triggers. Breathing techniques have been effective. Recommend gradual intensity increase next cycle.",
+      "sessions": [
+        {
+          "id": "sess_001",
+          "date": "2026-01-10T10:00:00",
+          "scenario": "traffic",
+          "duration": 120,
+          "avgStress": 72,
+          "peakStress": 91,
+          "finalLevel": "HIGH",
+          "safeZoneUses": 3,
+          "intensity": 30,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 20
+            },
+            {
+              "time": 10,
+              "score": 35
+            },
+            {
+              "time": 20,
+              "score": 52
+            },
+            {
+              "time": 30,
+              "score": 68
+            },
+            {
+              "time": 40,
+              "score": 80
+            },
+            {
+              "time": 50,
+              "score": 91
+            },
+            {
+              "time": 60,
+              "score": 85
+            },
+            {
+              "time": 70,
+              "score": 72
+            },
+            {
+              "time": 80,
+              "score": 78
+            },
+            {
+              "time": 90,
+              "score": 70
+            },
+            {
+              "time": 100,
+              "score": 65
+            },
+            {
+              "time": 110,
+              "score": 72
+            }
+          ],
+          "journalEntry": "Very overwhelming. The sounds of horns triggered me badly. Had to use safe mode 3 times. Glad I got through it though.",
+          "reflectionAnswers": {
+            "managementTechnique": "none",
+            "triggerMoment": "loud_horns",
+            "readinessNextSession": 2
+          }
+        },
+        {
+          "id": "sess_002",
+          "date": "2026-01-20T09:30:00",
+          "scenario": "traffic",
+          "duration": 180,
+          "avgStress": 58,
+          "peakStress": 79,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 2,
+          "intensity": 40,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 15
+            },
+            {
+              "time": 15,
+              "score": 30
+            },
+            {
+              "time": 30,
+              "score": 48
+            },
+            {
+              "time": 45,
+              "score": 62
+            },
+            {
+              "time": 60,
+              "score": 74
+            },
+            {
+              "time": 75,
+              "score": 79
+            },
+            {
+              "time": 90,
+              "score": 70
+            },
+            {
+              "time": 105,
+              "score": 58
+            },
+            {
+              "time": 120,
+              "score": 52
+            },
+            {
+              "time": 135,
+              "score": 55
+            },
+            {
+              "time": 150,
+              "score": 50
+            },
+            {
+              "time": 165,
+              "score": 58
+            }
+          ],
+          "journalEntry": "Better than last time. Used breathing techniques. Still struggled with sudden braking sounds but managed longer.",
+          "reflectionAnswers": {
+            "managementTechnique": "breathing",
+            "triggerMoment": "sudden_braking",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_003",
+          "date": "2026-02-05T11:00:00",
+          "scenario": "traffic",
+          "duration": 240,
+          "avgStress": 44,
+          "peakStress": 63,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 1,
+          "intensity": 55,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 12
+            },
+            {
+              "time": 20,
+              "score": 28
+            },
+            {
+              "time": 40,
+              "score": 42
+            },
+            {
+              "time": 60,
+              "score": 55
+            },
+            {
+              "time": 80,
+              "score": 63
+            },
+            {
+              "time": 100,
+              "score": 58
+            },
+            {
+              "time": 120,
+              "score": 48
+            },
+            {
+              "time": 140,
+              "score": 42
+            },
+            {
+              "time": 160,
+              "score": 38
+            },
+            {
+              "time": 180,
+              "score": 40
+            },
+            {
+              "time": 200,
+              "score": 35
+            },
+            {
+              "time": 220,
+              "score": 44
+            }
+          ],
+          "journalEntry": "Much more in control today. Only needed safe mode once. The grounding technique helped a lot.",
+          "reflectionAnswers": {
+            "managementTechnique": "grounding",
+            "triggerMoment": "intersection_noise",
+            "readinessNextSession": 4
+          }
+        },
+        {
+          "id": "sess_004",
+          "date": "2026-02-20T10:15:00",
+          "scenario": "crowd",
+          "duration": 300,
+          "avgStress": 38,
+          "peakStress": 54,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 0,
+          "intensity": 60,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 10
+            },
+            {
+              "time": 25,
+              "score": 22
+            },
+            {
+              "time": 50,
+              "score": 35
+            },
+            {
+              "time": 75,
+              "score": 48
+            },
+            {
+              "time": 100,
+              "score": 54
+            },
+            {
+              "time": 125,
+              "score": 50
+            },
+            {
+              "time": 150,
+              "score": 44
+            },
+            {
+              "time": 175,
+              "score": 38
+            },
+            {
+              "time": 200,
+              "score": 35
+            },
+            {
+              "time": 225,
+              "score": 32
+            },
+            {
+              "time": 250,
+              "score": 30
+            },
+            {
+              "time": 275,
+              "score": 38
+            }
+          ],
+          "journalEntry": "Tried a different scenario — crowds. Surprisingly manageable. No safe mode needed. Feeling more confident.",
+          "reflectionAnswers": {
+            "managementTechnique": "breathing",
+            "triggerMoment": "crowd_noise",
+            "readinessNextSession": 5
+          }
+        },
+        {
+          "id": "sess_005",
+          "date": "2026-03-10T09:00:00",
+          "scenario": "traffic",
+          "duration": 300,
+          "avgStress": 31,
+          "peakStress": 45,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 70,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 8
+            },
+            {
+              "time": 25,
+              "score": 18
+            },
+            {
+              "time": 50,
+              "score": 28
+            },
+            {
+              "time": 75,
+              "score": 38
+            },
+            {
+              "time": 100,
+              "score": 45
+            },
+            {
+              "time": 125,
+              "score": 40
+            },
+            {
+              "time": 150,
+              "score": 35
+            },
+            {
+              "time": 175,
+              "score": 30
+            },
+            {
+              "time": 200,
+              "score": 28
+            },
+            {
+              "time": 225,
+              "score": 25
+            },
+            {
+              "time": 250,
+              "score": 22
+            },
+            {
+              "time": 275,
+              "score": 31
+            }
+          ],
+          "journalEntry": "Best session yet. Stayed in low stress almost the whole time. Feeling like I'm making real progress.",
+          "reflectionAnswers": {
+            "managementTechnique": "mindfulness",
+            "triggerMoment": "none",
+            "readinessNextSession": 5
+          }
+        },
+        {
+          "id": "sess_006",
+          "date": "2026-03-27T11:44:02.569Z",
+          "scenario": "noise",
+          "duration": 1.071,
+          "avgStress": 12,
+          "peakStress": 20,
+          "finalLevel": "LOW",
+          "safeZoneUses": 2,
+          "intensity": 33,
+          "stressProgression": [
+            {
+              "time": 0.085,
+              "score": 3
+            },
+            {
+              "time": 0.2,
+              "score": 20
+            }
+          ],
+          "journalEntry": "",
+          "reflectionAnswers": {
+            "managementTechnique": "",
+            "triggerMoment": "",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_007",
+          "date": "2026-03-27T12:01:17.375Z",
+          "scenario": "crowd",
+          "duration": 97.844,
+          "avgStress": 36,
+          "peakStress": 45,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 1,
+          "intensity": 81,
+          "stressProgression": [
+            {
+              "time": 0.109,
+              "score": 9
+            },
+            {
+              "time": 0.206,
+              "score": 31
+            },
+            {
+              "time": 2.004,
+              "score": 41
+            },
+            {
+              "time": 4.004,
+              "score": 38
+            },
+            {
+              "time": 6.004,
+              "score": 35
+            },
+            {
+              "time": 8.004,
+              "score": 32
+            },
+            {
+              "time": 10.004,
+              "score": 35
+            },
+            {
+              "time": 12.005,
+              "score": 32
+            },
+            {
+              "time": 14.004,
+              "score": 33
+            },
+            {
+              "time": 16.004,
+              "score": 29
+            },
+            {
+              "time": 18.001,
+              "score": 33
+            },
+            {
+              "time": 20.004,
+              "score": 43
+            },
+            {
+              "time": 22.004,
+              "score": 37
+            },
+            {
+              "time": 24.004,
+              "score": 38
+            },
+            {
+              "time": 26.004,
+              "score": 37
+            },
+            {
+              "time": 28.004,
+              "score": 37
+            },
+            {
+              "time": 30.004,
+              "score": 38
+            },
+            {
+              "time": 32.004,
+              "score": 32
+            },
+            {
+              "time": 34.004,
+              "score": 30
+            },
+            {
+              "time": 36.004,
+              "score": 31
+            },
+            {
+              "time": 38.004,
+              "score": 40
+            },
+            {
+              "time": 40.004,
+              "score": 38
+            },
+            {
+              "time": 42.004,
+              "score": 34
+            },
+            {
+              "time": 44.004,
+              "score": 42
+            },
+            {
+              "time": 46.004,
+              "score": 39
+            },
+            {
+              "time": 48.004,
+              "score": 42
+            },
+            {
+              "time": 50.004,
+              "score": 37
+            },
+            {
+              "time": 52.004,
+              "score": 30
+            },
+            {
+              "time": 54.004,
+              "score": 35
+            },
+            {
+              "time": 56.004,
+              "score": 36
+            },
+            {
+              "time": 58.004,
+              "score": 37
+            },
+            {
+              "time": 60.005,
+              "score": 33
+            },
+            {
+              "time": 62.004,
+              "score": 39
+            },
+            {
+              "time": 64.004,
+              "score": 43
+            },
+            {
+              "time": 66.004,
+              "score": 41
+            },
+            {
+              "time": 68.004,
+              "score": 42
+            },
+            {
+              "time": 70.004,
+              "score": 33
+            },
+            {
+              "time": 72.004,
+              "score": 37
+            },
+            {
+              "time": 74.004,
+              "score": 40
+            },
+            {
+              "time": 76.004,
+              "score": 33
+            },
+            {
+              "time": 78.004,
+              "score": 34
+            },
+            {
+              "time": 80.003,
+              "score": 35
+            },
+            {
+              "time": 82.004,
+              "score": 42
+            },
+            {
+              "time": 84.004,
+              "score": 42
+            },
+            {
+              "time": 86.003,
+              "score": 42
+            },
+            {
+              "time": 88.003,
+              "score": 40
+            },
+            {
+              "time": 90.003,
+              "score": 38
+            },
+            {
+              "time": 92.004,
+              "score": 45
+            },
+            {
+              "time": 94.003,
+              "score": 35
+            },
+            {
+              "time": 96.004,
+              "score": 33
+            }
+          ],
+          "journalEntry": "",
+          "reflectionAnswers": {
+            "managementTechnique": "",
+            "triggerMoment": "",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_008",
+          "date": "2026-03-27T16:18:36.305Z",
+          "scenario": "noise",
+          "duration": 12.422,
+          "avgStress": 31,
+          "peakStress": 41,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 81,
+          "stressProgression": [
+            {
+              "time": 0.108,
+              "score": 5
+            },
+            {
+              "time": 0.201,
+              "score": 30
+            },
+            {
+              "time": 2.019,
+              "score": 41
+            },
+            {
+              "time": 4.003,
+              "score": 38
+            },
+            {
+              "time": 6.005,
+              "score": 35
+            },
+            {
+              "time": 8.005,
+              "score": 32
+            },
+            {
+              "time": 10.005,
+              "score": 35
+            },
+            {
+              "time": 12.005,
+              "score": 32
+            }
+          ],
+          "journalEntry": "",
+          "reflectionAnswers": {
+            "managementTechnique": "",
+            "triggerMoment": "",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_009",
+          "date": "2026-03-28T02:25:57.228Z",
+          "scenario": "crowd",
+          "duration": 4.234,
+          "avgStress": 21,
+          "peakStress": 32,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 50,
+          "stressProgression": [
+            {
+              "time": 0.158,
+              "score": 7
+            },
+            {
+              "time": 0.21,
+              "score": 16
+            },
+            {
+              "time": 2.004,
+              "score": 32
+            },
+            {
+              "time": 4.005,
+              "score": 28
+            }
+          ],
+          "journalEntry": "",
+          "reflectionAnswers": {
+            "managementTechnique": "",
+            "triggerMoment": "",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_010",
+          "date": "2026-03-28T04:27:30.090Z",
+          "scenario": "traffic",
+          "duration": 1.804,
+          "avgStress": 14,
+          "peakStress": 20,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 50,
+          "stressProgression": [
+            {
+              "time": 0.116,
+              "score": 7
+            },
+            {
+              "time": 0.179,
+              "score": 20
+            }
+          ],
+          "journalEntry": "",
+          "reflectionAnswers": {
+            "managementTechnique": "",
+            "triggerMoment": "",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_011",
+          "date": "2026-03-28T04:46:18.744Z",
+          "scenario": "traffic",
+          "duration": 2.484,
+          "avgStress": 24,
+          "peakStress": 32,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 50,
+          "stressProgression": [
+            {
+              "time": 0.113,
+              "score": 14
+            },
+            {
+              "time": 0.2,
+              "score": 25
+            },
+            {
+              "time": 2.001,
+              "score": 32
+            }
+          ],
+          "journalEntry": "sdsadasd",
+          "reflectionAnswers": {
+            "managementTechnique": "cognitive_reframing",
+            "triggerMoment": "loud_chanting",
+            "readinessNextSession": 3
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "first_session",
+          "unlockedAt": "2026-01-10"
+        },
+        {
+          "id": "five_sessions",
+          "unlockedAt": "2026-03-10"
+        },
+        {
+          "id": "safe_zone_used",
+          "unlockedAt": "2026-01-10"
+        },
+        {
+          "id": "low_stress_achieved",
+          "unlockedAt": "2026-03-10"
+        },
+        {
+          "id": "scenario_explorer",
+          "unlockedAt": "2026-02-20"
+        },
+        {
+          "id": "high_intensity",
+          "unlockedAt": "2026-03-27"
+        },
+        {
+          "id": "medium_achieved",
+          "unlockedAt": "2026-03-27"
+        },
+        {
+          "id": "zero_safe_zone",
+          "unlockedAt": "2026-03-27"
+        },
+        {
+          "id": "ten_sessions",
+          "unlockedAt": "2026-03-28"
+        }
+      ],
+      "adaptiveProfile": {
+        "knownTriggerDetails": [
+          "loud_horns",
+          "sudden_braking",
+          "intersection_noise",
+          "loud_chanting"
+        ],
+        "calmingTechniques": [
+          "breathing",
+          "grounding",
+          "mindfulness",
+          "cognitive_reframing"
+        ],
+        "progressScore": 71
+      }
+    },
+    {
+      "id": "usr_002",
+      "name": "James Okafor",
+      "age": 28,
+      "avatar": "JO",
+      "color": "#00D9FF",
+      "traumaType": "violence",
+      "triggerType": "crowd",
+      "sensitivityLevel": 80,
+      "therapyStartDate": "2026-02-01",
+      "therapistNotes": "James has high sensitivity to crowd environments. Early stages of therapy — keep intensity low and build gradually. Monitor safe zone usage closely.",
+      "sessions": [
+        {
+          "id": "sess_001",
+          "date": "2026-02-01T14:00:00",
+          "scenario": "crowd",
+          "duration": 90,
+          "avgStress": 81,
+          "peakStress": 96,
+          "finalLevel": "HIGH",
+          "safeZoneUses": 4,
+          "intensity": 25,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 25
+            },
+            {
+              "time": 10,
+              "score": 45
+            },
+            {
+              "time": 20,
+              "score": 65
+            },
+            {
+              "time": 30,
+              "score": 82
+            },
+            {
+              "time": 40,
+              "score": 91
+            },
+            {
+              "time": 50,
+              "score": 96
+            },
+            {
+              "time": 60,
+              "score": 88
+            },
+            {
+              "time": 70,
+              "score": 79
+            },
+            {
+              "time": 80,
+              "score": 81
+            }
+          ],
+          "journalEntry": "Really hard. Felt like I couldn't breathe. The crowd sounds were too much. Will try again.",
+          "reflectionAnswers": {
+            "managementTechnique": "none",
+            "triggerMoment": "crowd_surge",
+            "readinessNextSession": 1
+          }
+        },
+        {
+          "id": "sess_002",
+          "date": "2026-02-15T15:00:00",
+          "scenario": "crowd",
+          "duration": 120,
+          "avgStress": 68,
+          "peakStress": 84,
+          "finalLevel": "HIGH",
+          "safeZoneUses": 2,
+          "intensity": 30,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 20
+            },
+            {
+              "time": 15,
+              "score": 40
+            },
+            {
+              "time": 30,
+              "score": 58
+            },
+            {
+              "time": 45,
+              "score": 72
+            },
+            {
+              "time": 60,
+              "score": 84
+            },
+            {
+              "time": 75,
+              "score": 78
+            },
+            {
+              "time": 90,
+              "score": 68
+            },
+            {
+              "time": 105,
+              "score": 68
+            }
+          ],
+          "journalEntry": "Slightly better. Managed 2 minutes longer before needing the safe mode. Trying to focus on my feet.",
+          "reflectionAnswers": {
+            "managementTechnique": "grounding",
+            "triggerMoment": "loud_chanting",
+            "readinessNextSession": 2
+          }
+        },
+        {
+          "id": "sess_003",
+          "date": "2026-03-05T10:30:00",
+          "scenario": "crowd",
+          "duration": 180,
+          "avgStress": 55,
+          "peakStress": 72,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 1,
+          "intensity": 40,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 18
+            },
+            {
+              "time": 20,
+              "score": 35
+            },
+            {
+              "time": 40,
+              "score": 52
+            },
+            {
+              "time": 60,
+              "score": 68
+            },
+            {
+              "time": 80,
+              "score": 72
+            },
+            {
+              "time": 100,
+              "score": 65
+            },
+            {
+              "time": 120,
+              "score": 55
+            },
+            {
+              "time": 140,
+              "score": 50
+            },
+            {
+              "time": 160,
+              "score": 48
+            },
+            {
+              "time": 180,
+              "score": 55
+            }
+          ],
+          "journalEntry": "Big improvement! Stayed in MEDIUM instead of HIGH. Grounding technique working. Felt present.",
+          "reflectionAnswers": {
+            "managementTechnique": "grounding",
+            "triggerMoment": "sudden_shout",
+            "readinessNextSession": 3
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "first_session",
+          "unlockedAt": "2026-02-01"
+        },
+        {
+          "id": "safe_zone_used",
+          "unlockedAt": "2026-02-01"
+        },
+        {
+          "id": "medium_achieved",
+          "unlockedAt": "2026-03-05"
+        }
+      ],
+      "adaptiveProfile": {
+        "knownTriggerDetails": [
+          "crowd_surge",
+          "loud_chanting",
+          "sudden_shout"
+        ],
+        "calmingTechniques": [
+          "grounding"
+        ],
+        "progressScore": 42
+      }
+    },
+    {
+      "id": "usr_003",
+      "name": "Priya Nair",
+      "age": 41,
+      "avatar": "PN",
+      "color": "#00E676",
+      "traumaType": "disaster",
+      "triggerType": "noise",
+      "sensitivityLevel": 55,
+      "therapyStartDate": "2026-01-25",
+      "therapistNotes": "Priya responds well to structured sessions. Noise-related triggers from a past earthquake. Excellent progress — consistently reducing stress scores month over month.",
+      "sessions": [
+        {
+          "id": "sess_001",
+          "date": "2026-01-25T08:00:00",
+          "scenario": "noise",
+          "duration": 180,
+          "avgStress": 60,
+          "peakStress": 80,
+          "finalLevel": "HIGH",
+          "safeZoneUses": 2,
+          "intensity": 40,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 18
+            },
+            {
+              "time": 18,
+              "score": 35
+            },
+            {
+              "time": 36,
+              "score": 55
+            },
+            {
+              "time": 54,
+              "score": 70
+            },
+            {
+              "time": 72,
+              "score": 80
+            },
+            {
+              "time": 90,
+              "score": 75
+            },
+            {
+              "time": 108,
+              "score": 65
+            },
+            {
+              "time": 126,
+              "score": 58
+            },
+            {
+              "time": 144,
+              "score": 55
+            },
+            {
+              "time": 162,
+              "score": 60
+            }
+          ],
+          "journalEntry": "Rumbling sounds felt like tremors. Stepped out twice but returned. Proud I finished.",
+          "reflectionAnswers": {
+            "managementTechnique": "breathing",
+            "triggerMoment": "rumbling_bass",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_002",
+          "date": "2026-02-08T08:30:00",
+          "scenario": "noise",
+          "duration": 240,
+          "avgStress": 45,
+          "peakStress": 65,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 1,
+          "intensity": 55,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 14
+            },
+            {
+              "time": 22,
+              "score": 28
+            },
+            {
+              "time": 44,
+              "score": 42
+            },
+            {
+              "time": 66,
+              "score": 58
+            },
+            {
+              "time": 88,
+              "score": 65
+            },
+            {
+              "time": 110,
+              "score": 58
+            },
+            {
+              "time": 132,
+              "score": 50
+            },
+            {
+              "time": 154,
+              "score": 44
+            },
+            {
+              "time": 176,
+              "score": 40
+            },
+            {
+              "time": 198,
+              "score": 38
+            },
+            {
+              "time": 220,
+              "score": 45
+            }
+          ],
+          "journalEntry": "Managed longer and lower stress. Remembering it's not real helps me stay grounded.",
+          "reflectionAnswers": {
+            "managementTechnique": "cognitive_reframing",
+            "triggerMoment": "high_pitch_alarm",
+            "readinessNextSession": 4
+          }
+        },
+        {
+          "id": "sess_003",
+          "date": "2026-02-22T09:00:00",
+          "scenario": "noise",
+          "duration": 300,
+          "avgStress": 32,
+          "peakStress": 48,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 65,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 10
+            },
+            {
+              "time": 27,
+              "score": 22
+            },
+            {
+              "time": 54,
+              "score": 35
+            },
+            {
+              "time": 81,
+              "score": 44
+            },
+            {
+              "time": 108,
+              "score": 48
+            },
+            {
+              "time": 135,
+              "score": 42
+            },
+            {
+              "time": 162,
+              "score": 36
+            },
+            {
+              "time": 189,
+              "score": 30
+            },
+            {
+              "time": 216,
+              "score": 28
+            },
+            {
+              "time": 243,
+              "score": 26
+            },
+            {
+              "time": 270,
+              "score": 32
+            }
+          ],
+          "journalEntry": "No safe mode today. Full session at LOW. This is incredible. I feel free.",
+          "reflectionAnswers": {
+            "managementTechnique": "cognitive_reframing",
+            "triggerMoment": "none",
+            "readinessNextSession": 5
+          }
+        },
+        {
+          "id": "sess_004",
+          "date": "2026-03-12T08:00:00",
+          "scenario": "crowd",
+          "duration": 300,
+          "avgStress": 28,
+          "peakStress": 40,
+          "finalLevel": "LOW",
+          "safeZoneUses": 0,
+          "intensity": 75,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 8
+            },
+            {
+              "time": 27,
+              "score": 18
+            },
+            {
+              "time": 54,
+              "score": 28
+            },
+            {
+              "time": 81,
+              "score": 36
+            },
+            {
+              "time": 108,
+              "score": 40
+            },
+            {
+              "time": 135,
+              "score": 36
+            },
+            {
+              "time": 162,
+              "score": 30
+            },
+            {
+              "time": 189,
+              "score": 26
+            },
+            {
+              "time": 216,
+              "score": 24
+            },
+            {
+              "time": 243,
+              "score": 22
+            },
+            {
+              "time": 270,
+              "score": 28
+            }
+          ],
+          "journalEntry": "Tried crowds at high intensity. Still LOW. The techniques are becoming automatic now.",
+          "reflectionAnswers": {
+            "managementTechnique": "mindfulness",
+            "triggerMoment": "none",
+            "readinessNextSession": 5
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "first_session",
+          "unlockedAt": "2026-01-25"
+        },
+        {
+          "id": "five_sessions",
+          "unlockedAt": "2026-03-12"
+        },
+        {
+          "id": "safe_zone_used",
+          "unlockedAt": "2026-01-25"
+        },
+        {
+          "id": "low_stress_achieved",
+          "unlockedAt": "2026-02-22"
+        },
+        {
+          "id": "zero_safe_zone",
+          "unlockedAt": "2026-02-22"
+        },
+        {
+          "id": "scenario_explorer",
+          "unlockedAt": "2026-03-12"
+        },
+        {
+          "id": "high_intensity",
+          "unlockedAt": "2026-03-12"
+        }
+      ],
+      "adaptiveProfile": {
+        "knownTriggerDetails": [
+          "rumbling_bass",
+          "high_pitch_alarm"
+        ],
+        "calmingTechniques": [
+          "breathing",
+          "cognitive_reframing",
+          "mindfulness"
+        ],
+        "progressScore": 88
+      }
+    },
+    {
+      "id": "usr_004",
+      "name": "Marcus Webb",
+      "age": 52,
+      "avatar": "MW",
+      "color": "#FFB300",
+      "traumaType": "loss",
+      "triggerType": "crowd",
+      "sensitivityLevel": 45,
+      "therapyStartDate": "2026-03-01",
+      "therapistNotes": "Marcus is in early stages. Grief-related trauma manifesting as crowd avoidance. Good communication skills — likely to progress well with consistent sessions.",
+      "sessions": [
+        {
+          "id": "sess_001",
+          "date": "2026-03-01T16:00:00",
+          "scenario": "crowd",
+          "duration": 150,
+          "avgStress": 50,
+          "peakStress": 70,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 1,
+          "intensity": 35,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 15
+            },
+            {
+              "time": 15,
+              "score": 28
+            },
+            {
+              "time": 30,
+              "score": 42
+            },
+            {
+              "time": 45,
+              "score": 58
+            },
+            {
+              "time": 60,
+              "score": 70
+            },
+            {
+              "time": 75,
+              "score": 65
+            },
+            {
+              "time": 90,
+              "score": 55
+            },
+            {
+              "time": 105,
+              "score": 48
+            },
+            {
+              "time": 120,
+              "score": 45
+            },
+            {
+              "time": 135,
+              "score": 50
+            }
+          ],
+          "journalEntry": "First time in a long time being in a crowd, even a virtual one. Felt sad more than scared. One break needed.",
+          "reflectionAnswers": {
+            "managementTechnique": "breathing",
+            "triggerMoment": "family_sounds",
+            "readinessNextSession": 3
+          }
+        },
+        {
+          "id": "sess_002",
+          "date": "2026-03-18T15:30:00",
+          "scenario": "crowd",
+          "duration": 200,
+          "avgStress": 42,
+          "peakStress": 60,
+          "finalLevel": "MEDIUM",
+          "safeZoneUses": 1,
+          "intensity": 45,
+          "stressProgression": [
+            {
+              "time": 0,
+              "score": 12
+            },
+            {
+              "time": 20,
+              "score": 26
+            },
+            {
+              "time": 40,
+              "score": 40
+            },
+            {
+              "time": 60,
+              "score": 54
+            },
+            {
+              "time": 80,
+              "score": 60
+            },
+            {
+              "time": 100,
+              "score": 54
+            },
+            {
+              "time": 120,
+              "score": 46
+            },
+            {
+              "time": 140,
+              "score": 40
+            },
+            {
+              "time": 160,
+              "score": 38
+            },
+            {
+              "time": 180,
+              "score": 42
+            }
+          ],
+          "journalEntry": "Felt calmer this time. Breathing helped. The crowd felt less threatening when I focused on one thing.",
+          "reflectionAnswers": {
+            "managementTechnique": "breathing",
+            "triggerMoment": "children_laughing",
+            "readinessNextSession": 3
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "first_session",
+          "unlockedAt": "2026-03-01"
+        },
+        {
+          "id": "safe_zone_used",
+          "unlockedAt": "2026-03-01"
+        }
+      ],
+      "adaptiveProfile": {
+        "knownTriggerDetails": [
+          "family_sounds",
+          "children_laughing"
+        ],
+        "calmingTechniques": [
+          "breathing"
+        ],
+        "progressScore": 28
+      }
+    }
+  ]
+}
